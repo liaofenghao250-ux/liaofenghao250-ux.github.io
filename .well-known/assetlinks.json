@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.liaofenghao250ux.twa",
+      "sha256_cert_fingerprints": [
+        "4F:8D:56:4A:63:99:B6:AB:29:5D:3E:94:24:0B:3F:CE:B7:C7:0B:60:C9:14:B7:FA:1C:C4:9B:EE:EA:52:04:DB"
+      ]
+    }
+  }
+]
